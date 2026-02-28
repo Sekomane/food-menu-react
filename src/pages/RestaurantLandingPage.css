@@ -1,0 +1,709 @@
+/* ==============================
+   Global Reset & Base Styles
+============================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html, #root {
+  background-image: url('/assets/background-image.png');
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  overflow-x: hidden;
+}
+
+.restaurant-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ==============================
+   Navbar
+============================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  background-color: #333333;
+  position: relative;
+}
+
+.logo {
+  font-weight: 500;
+  font-size: 1.8rem;
+  color: white;
+  margin-left: 10px;
+}
+
+.logo-img {
+  width: 60px;
+  height: 60px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-link {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: white;
+  font-weight: 600;
+  padding: 8px 12px;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.btn-secondary {
+  background: transparent;
+  padding: 8px 15px;
+  color: #FFA500;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 20px;
+  border: 1px solid #FFA500;
+}
+
+.menu-icon {
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Mobile menu toggle */
+.mobile-menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* ==============================
+   Hero Section
+============================== */
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 60vh;
+  padding: 0px;
+  margin-bottom: 0px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-text {
+  width: 100%;
+  z-index: 2;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  color: white;
+  font-weight: 600;
+}
+
+/* ==============================
+   Orange Sections
+============================== */
+.orange-section {
+  background-color: #333333;
+  margin-top: 0;
+  padding-top:0;
+  padding-bottom: 0;
+}
+
+.orange-section-two {
+  background-color: #2b2c32ff;
+  padding: 2rem 0;
+  margin-top: 0;
+}
+
+.content .title {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.content {
+  max-width: 400px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.orange-section h1 {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.orange-grid {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.orange-card {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  background: transparent;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.orange-card .text-overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  width: 100%;
+  color: white;
+  padding: 15px;
+  font-weight: 700;
+}
+
+.orange-img,
+.juice-img {
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.juice-image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.orange-item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.orange-item .title {
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+  margin-top: 0.8rem;
+  text-align: center;
+}
+
+.orange-item .subtitle {
+  font-size: 0.8rem;
+  color: #aaa;
+  text-align: center;
+}
+
+/* ==============================
+   Seeds Section
+============================== */
+.seeds-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin: 0 0;
+  margin-bottom: 0;
+  padding: 20px;
+  color: black;
+  background: #333333;
+}
+
+.seeds-section h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  width: 100%;
+  line-height: 1.3;
+  color: white;
+  text-align: center;
+}
+
+.benefit-card {
+  background: #FFFFFF;
+  border-radius: 15px;
+  padding: 30px;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.benefit-card h4 {
+  color: #000;
+  margin-bottom: 15px;
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.benefit-card p {
+  color: #555;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ==============================
+   Buttons
+============================== */
+.btn-primary {
+  background: #d97a07ff;
+  border: none;
+  padding: 12px 30px;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  display: block;
+  margin: 20px auto;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background: #b36606;
+}
+
+/* ==============================
+   Footer
+============================== */
+.footer {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1rem;
+  background-color: #2b2c32ff;
+  font-family: Arial, sans-serif;
+  color: #333;
+  gap: 2rem;
+  margin-top: 0; 
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-main-img {
+  max-width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+.footer-benefits {
+  padding: 0 1rem;
+}
+
+.footer-heading {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+}
+
+.benefit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  max-width: 100%;
+  flex-direction: column;
+  text-align: center;
+  color: white;
+}
+
+.benefit-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.benefit-title {
+  font-weight: 600;
+  margin: 0.5rem 0 0.2rem;
+}
+
+.footer-hours {
+  font-size: 0.9rem;
+  color: white;
+  text-align: center;
+}
+
+.footer-hours ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer-hours li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-hours span {
+  font-weight: 600;
+  display: inline-block;
+  min-width: 100px;
+}
+
+/* ==============================
+   Responsive Styles
+============================== */
+@media (min-width: 576px) {
+  .hero-text h1 {
+    font-size: 3rem;
+  }
+  
+  .hero-text p {
+    font-size: 1.3rem;
+  }
+
+  .benefit-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .benefit-item {
+    flex: 1 1 200px;
+    max-width: 200px;
+  }
+}
+
+@media (min-width: 768px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+
+  .nav-links {
+    gap: 30px;
+  }
+
+  .hero {
+    min-height: 70vh;
+    padding: 60px;
+  }
+
+  .hero-text {
+    width: 50%;
+    text-align: left;
+  }
+
+  .hero-text h1 {
+    font-size: 3.5rem;
+  }
+
+  .orange-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .orange-card {
+    width: calc(50% - 20px);
+  }
+
+  .seeds-section {
+    flex-direction: row;
+    padding: 40px;
+  }
+
+  .seeds-section h3 {
+    text-align: left;
+    flex: 1;
+  }
+
+  .footer {
+    flex-direction: row;
+    padding: 2rem 3rem;
+  }
+
+  .footer-benefits {
+    padding: 0 2rem;
+  }
+
+  .benefit-list {
+    flex-direction: row;
+    gap: 0.8rem;
+  }
+
+  .benefit-item {
+    flex-direction: row;
+    text-align: left;
+    max-width: 180px;
+  }
+
+  .footer-hours {
+    text-align: left;
+  }
+}
+
+@media (min-width: 992px) {
+  .hero-text h1 {
+    font-size: 4rem;
+  }
+
+  .orange-card {
+    width: calc(33.333% - 20px);
+  }
+
+  .content {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .benefit-list {
+    justify-content: space-around;
+  }
+}
+
+@media (min-width: 1200px) {
+  .restaurant-container {
+    padding: 0;
+  }
+}
+/* Horizontal layout styles */
+.horizontal-layout {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 2rem;
+}
+
+/* Featuresone specific horizontal adjustments */
+.orange-section .horizontal-layout {
+  padding: 0 2rem;
+}
+
+.orange-section .horizontal-layout .orange-item {
+  flex: 1;
+  min-width: 30%;
+}
+
+.orange-section .horizontal-layout .content {
+  flex: 1;
+  min-width: 40%;
+  padding: 0 2rem;
+}
+
+/* Features specific horizontal adjustments */
+.orange-section-two .horizontal-layout .orange-item {
+  flex: 1;
+  min-width: 30%;
+}
+
+.seeds-section.horizontal-layout {
+  padding: 2rem;
+}
+
+.seeds-section.horizontal-layout h3 {
+  flex: 1;
+  min-width: 30%;
+  margin-right: 2rem;
+}
+
+.seeds-section.horizontal-layout .benef {
+  flex: 1;
+  min-width: 30%;
+}
+
+.seeds-section.horizontal-layout .benefit-card {
+  flex: 1;
+  min-width: 30%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .horizontal-layout {
+    flex-wrap: wrap;
+  }
+  
+  .orange-section .horizontal-layout .orange-item,
+  .orange-section .horizontal-layout .content,
+  .orange-section-two .horizontal-layout .orange-item,
+  .seeds-section.horizontal-layout h3,
+  .seeds-section.horizontal-layout .benef,
+  .seeds-section.horizontal-layout .benefit-card {
+    min-width: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .horizontal-layout {
+    flex-direction: column;
+  }
+  
+  .orange-section .horizontal-layout .orange-item,
+  .orange-section .horizontal-layout .content,
+  .orange-section-two .horizontal-layout .orange-item,
+  .seeds-section.horizontal-layout h3,
+  .seeds-section.horizontal-layout .benef,
+  .seeds-section.horizontal-layout .benefit-card {
+    min-width: 100%;
+    margin-bottom: 2rem;
+  }
+  
+  .orange-section .horizontal-layout .content {
+    order: 3;
+  }
+}
+
+/* Horizontal layout adjustments for Featuresone */
+.orange-section .horizontal-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.orange-section .content {
+  flex: 1;
+  max-width: 50%;
+  padding-right: 2rem;
+}
+
+.orange-section .right-aligned {
+  display: flex;
+  justify-content: flex-end;
+  flex: 1;
+  max-width: 50%;
+}
+
+.orange-section .juice-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .orange-section .horizontal-layout {
+    flex-direction: column;
+  }
+  
+  .orange-section .content,
+  .orange-section .right-aligned {
+    max-width: 100%;
+    padding-right: 0;
+    margin-bottom: 2rem;
+  }
+  
+  .orange-section .right-aligned {
+    order: 2; /* Ensure image comes after content on mobile */
+  }
+}
+/* Three Column Layout */
+.orange-section .three-column-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 2rem; /* Space between columns */
+}
+
+.orange-section .left-image {
+  flex: 1;
+  max-width: 30%;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.orange-section .content {
+  flex: 1;
+  max-width: 40%;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.orange-section .right-image {
+  flex: 1;
+  max-width: 30%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.orange-section .juice-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Responsive Behavior */
+@media (max-width: 992px) {
+  .orange-section .three-column-layout {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .orange-section .three-column-layout {
+    flex-direction: column;
+  }
+  
+  .orange-section .left-image,
+  .orange-section .content,
+  .orange-section .right-image {
+    max-width: 100%;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .orange-section .right-image {
+    order: 3; /* Makes it appear last on mobile */
+  }
+  
+  .orange-section .content {
+    order: 2;
+  }
+}
